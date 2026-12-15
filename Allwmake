@@ -6,7 +6,7 @@ cd ${0%/*} || exit 1    # Run from this directory
 
 if [ -z ${COOLPROP_INCLUDE_DIR+x} ] || [ -z ${COOLPROP_LIB_DIR+x} ]
 then
-    : "${COOLPROP_VERSION:=8.0.0}"
+    : "${COOLPROP_VERSION:=8.1.0}"
 
     echo "    using prebuilt libCoolPropLib.so.$COOLPROP_VERSION"
 
@@ -38,7 +38,7 @@ else
 fi
 
 wmake $targetType
-wmake test/coolpropProperties
-wmake test/coolpropThermo
+wmake $targetType test/coolpropProperties
+wmake $targetType test/coolpropThermo
 
 #------------------------------------------------------------------------------

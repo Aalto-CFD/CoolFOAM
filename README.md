@@ -198,7 +198,7 @@ cd CoolFOAM
 with OpenFOAM sourced, then compile with one of the two options below. The
 build downloads the pre-built CoolProp shared library and its `CoolPropLib.h`
 header into the target library directory automatically (override
-`COOLPROP_VERSION` to pin a release other than the default `8.0.0`).
+`COOLPROP_VERSION` to pin a release other than the default `8.1.0`).
 
 #### Option A: Compile into your OpenFOAM `$WM_PROJECT_SITE` (default)
 ```sh
